@@ -1,1 +1,1 @@
-Welcome to the labrabota4gr14a-Leshenka1 wiki!
+Лада 4 , Задание 5. Разработка спецификации проекта на языке UML
