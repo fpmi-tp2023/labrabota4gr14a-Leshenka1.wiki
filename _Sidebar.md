@@ -1,3 +1,8 @@
 1. [Problem definition](https://github.com/fpmi-tp2023/labrabota4gr14a-Leshenka1/wiki/Problem-definition)
 2. [Function abilities](https://github.com/fpmi-tp2023/labrabota4gr14a-Leshenka1/wiki/Program-abilities)
 3. [Glossary](https://github.com/fpmi-tp2023/labrabota4gr14a-Leshenka1/wiki/Glossary)
+4. [UML диаграмма вариантов использования](https://github.com/fpmi-tp2023/labrabota4gr14a-Leshenka1/wiki/UML-диаграмма-вариантов-использования)
+5. [Диаграмма деятельности](https://github.com/fpmi-tp2023/labrabota4gr14a-Leshenka1/wiki/Диаграмма-деятельности)
+6. [Диаграмма классов](https://github.com/fpmi-tp2023/labrabota4gr14a-Leshenka1/wiki/Диаграмма-классов)
+7. [Диаграмма компонентов](https://github.com/fpmi-tp2023/labrabota4gr14a-Leshenka1/wiki/Диаграмма-компонентов)
+8. [Диаграмма последовательности](https://github.com/fpmi-tp2023/labrabota4gr14a-Leshenka1/wiki/Диаграмма-последовательности-crudStudent())
