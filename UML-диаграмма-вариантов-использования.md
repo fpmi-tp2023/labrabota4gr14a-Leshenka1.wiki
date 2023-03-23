@@ -1,5 +1,5 @@
 
-![папка в google disk с диаграммой](https://drive.google.com/drive/folders/1DIedfcDV5t7NNhy-TX1uPUOtqwuNshTU)
+[папка в google disk с диаграммой](https://drive.google.com/drive/folders/1DIedfcDV5t7NNhy-TX1uPUOtqwuNshTU)
 ## Описание варианта использования «Войти в систему»:
 * Краткое описание: Описывается вход пользователя в систему.
 * Область действия: система как «чёрный ящик».
