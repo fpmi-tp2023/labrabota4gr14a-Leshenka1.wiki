@@ -1,0 +1,1 @@
+![UML-диаграмма вариантов использования](https://drive.google.com/drive/folders/1DIedfcDV5t7NNhy-TX1uPUOtqwuNshTU)
